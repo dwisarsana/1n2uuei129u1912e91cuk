@@ -1,0 +1,204 @@
+{
+  "prompts": [
+    {
+      "id": 1,
+      "text": "Style & Mood: Photorealistic night, Japanese street racing, mysterious urban. Subject (auto-match gender to input photo): Indonesian young person, dark blue hoodie, black pants, white sneakers, black backpack, hands in pockets, looking up toward the camera from a high angle. Vehicle (Sports Car): Silver Nissan Skyline R34, blue stripe, full body kit, kanji stickers on the hood, blue-glowing interior. Environment: Roadside, wet asphalt with white lane markings, blue-tiled sidewalk, white poles, neon signage. Color & Lighting: Blue-green neon, high contrast, streetlight reflections on car body and wet asphalt. Technical Notes: 9:16 aspect ratio, high angle, soft depth of field, cinematic neon flare."
+    },
+    {
+      "id": 2,
+      "text": "Style & Mood: Photorealistic, light drizzle, Tokyo drift vibe. Subject (auto-match gender to input photo): Person in mid-20s, black bomber jacket, dark jeans, undercut hair, holding a transparent umbrella. Vehicle (Sports Car): Orange Toyota Supra MK4, widebody, deep-dish wheels, visible intercooler. Environment: Narrow alley with lanterns, katakana billboards, reflective puddles. Color & Lighting: Magenta-cyan neon, dramatic wet highlights, thin mist. Technical Notes: 9:16 aspect ratio, 35mm lens, slightly slow shutter for motion glow."
+    },
+    {
+      "id": 3,
+      "text": "Style & Mood: Photorealistic night, cyber-street. Subject (auto-match gender to input photo): Indonesian person in their 20s, dark blue leather jacket, black crop top, boots, arms crossed. Vehicle (Sports Car): Yellow Mazda RX-7 FD, minimal black livery, half-open pop-up lights. Environment: City rooftop parking, glass-tower skyline, metal fence. Color & Lighting: Neon blue-yellow, strong back rim light, city bokeh. Technical Notes: 9:16 aspect ratio, low angle, shallow DOF, cinematic teal-orange tone."
+    },
+    {
+      "id": 4,
+      "text": "Style & Mood: Photorealistic dusk-to-night, elegant street racing. Subject (auto-match gender to input photo): Indonesian person, gray hoodie, black snapback, metal wristwatch. Vehicle (Sports Car): Red Mitsubishi Lancer Evolution IX, large GT wing, roll cage. Environment: Empty toll bridge, glowing lane markers, guard rails. Color & Lighting: Amber-blue, medium contrast, sodium streetlights. Technical Notes: 9:16 aspect ratio, rule-of-thirds composition, fine grain."
+    },
+    {
+      "id": 5,
+      "text": "Style & Mood: Photorealistic, foggy night after rain. Subject (auto-match gender to input photo): Person in their 20s, dark green parka, earbuds, holding a helmet. Vehicle (Motorcycle): Blue-white Yamaha R6, glossy fairing, titanium exhaust. Environment: Under a flyover, wet concrete walls, neon graffiti. Color & Lighting: Blue-purple neon, diffused fog, reflective puddles. Technical Notes: 9:16 aspect ratio, 1/60 shutter, medium DOF."
+    },
+    {
+      "id": 6,
+      "text": "Style & Mood: Photorealistic, futuristic noir. Subject (auto-match gender to input photo): Indonesian person, slim-fit black suit, shirt without tie, leaning on a door. Vehicle (Sports Car): Matte black Audi R8, DRLs on, carbon brakes. Environment: Underground parking corridor, yellow lines, convex safety mirror. Color & Lighting: Industrial teal-green, crisp white rim light, deep shadows. Technical Notes: 9:16 aspect ratio, 50mm lens, high contrast."
+    },
+    {
+      "id": 7,
+      "text": "Style & Mood: Photorealistic, casual street style. Subject (auto-match gender to input photo): Indonesian person, oversized blue hoodie, cargo pants, chunky sneakers, ponytail. Vehicle (Sports Car): White Honda Civic Type R FK8, red accents, large diffuser. Environment: Highway rest area at night, lit vending machines, traffic cones. Color & Lighting: Cool white-blue, soft ambient light, glass reflections. Technical Notes: 9:16 aspect ratio, pronounced HDR feel, crisp clarity."
+    },
+    {
+      "id": 8,
+      "text": "Style & Mood: Photorealistic, drift pit vibe. Subject (auto-match gender to input photo): Person in their early 20s, blue-white varsity jacket, fingerless gloves, slight smile. Vehicle (Sports Car): Purple Nissan Silvia S15, aggressive camber, tire smoke. Environment: Open pit stop, oil drums, Japanese sponsor banners. Color & Lighting: Purple-cyan neon, strong backlight, smoke particles. Technical Notes: 9:16 aspect ratio, 1/100 shutter to freeze smoke, light grain."
+    },
+    {
+      "id": 9,
+      "text": "Style & Mood: Photorealistic, retro 90s street. Subject (auto-match gender to input photo): Indonesian person, blue windbreaker, bucket hat, film camera around neck. Vehicle (Sports Car): Panda Toyota AE86, classic livery, Watanabe wheels. Environment: Mountain incline with sparse streetlights, thin fog. Color & Lighting: Deep blue-amber, soft contrast, streetlight flares. Technical Notes: 9:16 aspect ratio, leading-lines composition, medium DOF."
+    },
+    {
+      "id": 10,
+      "text": "Style & Mood: Photorealistic, elegant minimal. Subject (auto-match gender to input photo): Indonesian person, black turtleneck, long coat, thin glasses. Vehicle (Sports Car): Navy blue Porsche 911 GT3, large wing, yellow calipers. Environment: In front of a modern hotel, wet marble, canopy lights. Color & Lighting: Navy blue-warm gold, luxurious reflections. Technical Notes: 9:16 aspect ratio, 35mm lens, clean high-end tone."
+    },
+    {
+      "id": 11,
+      "text": "Style & Mood: Photorealistic, vibrant techno-street. Subject (auto-match gender to input photo): Indonesian person, cyan crop hoodie, black joggers, white shoes. Vehicle (Sports Car): Blue Subaru BRZ, low body kit, cyan underglow. Environment: Alley with LED strips, overhead cables, torn posters. Color & Lighting: Cyan-magenta, sharp rim light, neon bokeh. Technical Notes: 9:16 aspect ratio, dramatic low angle, subtle vignette."
+    },
+    {
+      "id": 12,
+      "text": "Style & Mood: Photorealistic, windy night. Subject (auto-match gender to input photo): Indonesian person, navy parka, thin scarf, holding car keys. Vehicle (Sports Car): Pearl white Lexus LC500, massive grille, signature L headlights. Environment: Office building forecourt, glass planters, metal trims. Color & Lighting: Cold white-steel blue, glass reflections, clean shadows. Technical Notes: 9:16 aspect ratio, gentle polarizer effect, mid-high clarity."
+    },
+    {
+      "id": 13,
+      "text": "Style & Mood: Photorealistic, street fashion editorial. Subject (auto-match gender to input photo): Indonesian person, dark blue trench coat, black sling bag, one leg crossed. Vehicle (Sports Car): Emerald green BMW M4 Competition, carbon roof. Environment: City-center crosswalk, LED billboards. Color & Lighting: Emerald green-electric blue, sharp contrast. Technical Notes: 9:16 aspect ratio, fast shutter, frozen background pedestrians."
+    },
+    {
+      "id": 14,
+      "text": "Style & Mood: Photorealistic, neon rain. Subject (auto-match gender to input photo): Indonesian person, blue rain jacket, headphones on neck, holding a canned drink. Vehicle (Sports Car): White GR Yaris, rally stance, yellow fog lights. Environment: Narrow shop lane, hiragana signage, large puddle. Color & Lighting: Blue-yellow, neon bloom, intense reflections. Technical Notes: 9:16 aspect ratio, f/1.8 aperture, shallow DOF."
+    },
+    {
+      "id": 15,
+      "text": "Style & Mood: Photorealistic, luxury street. Subject (auto-match gender to input photo): Indonesian person, dark blue blazer, tailored pants, heeled boots. Vehicle (Sports Car): Silver Mercedes-AMG GT, Panamericana grille, red brakes. Environment: Business district, ground lights, granite walls. Color & Lighting: Silver-ice blue, smooth highlights, deep shadows. Technical Notes: 9:16 aspect ratio, symmetrical composition, cool tone."
+    },
+    {
+      "id": 16,
+      "text": "Style & Mood: Photorealistic, realistic fast-food parking lot at night. Subject (auto-match gender to input photo): 20-year-old Indonesian person, plain black T-shirt, black shorts, white slip-on shoes, Korean-style black hair, holding a MacBook, other hand in pocket, face slightly turned. Vehicle (Sports Car): Silver BMW i8 with Indonesian plate AR 1 L parked parallel to a black McLaren Senna with plate AB 7 D. Environment: McD parking lot with recognizable signage, painted lines, shopping carts. Color & Lighting: Natural sodium streetlights, cool-blue ambient spill, wet asphalt reflections. Technical Notes: 9:16 aspect ratio, eye-level angle, moderate DOF."
+    },
+    {
+      "id": 17,
+      "text": "Style & Mood: Photorealistic, clean tuner meet. Subject (auto-match gender to input photo): Indonesian person, navy windbreaker, black chinos, white cap, thumbs hooked on pockets. Vehicle (Sports Car): White Nissan GT-R R35, carbon lip, titanium exhaust tips. Environment: Open-air parking deck, skyline glow, safety rails. Color & Lighting: Cool blue-white, crisp highlights, minimal shadows. Technical Notes: 9:16 aspect ratio, 28mm lens, high clarity."
+    },
+    {
+      "id": 18,
+      "text": "Style & Mood: Photorealistic, rainy tunnel exit. Subject (auto-match gender to input photo): Indonesian person, black leather biker jacket, skinny jeans, holding helmet at hip. Vehicle (Motorcycle): Kawasaki Ninja ZX-6R green, water beads on fairing. Environment: Tunnel mouth, streaming water, reflective tiles. Color & Lighting: Green-cyan accents, specular highlights, moody shadows. Technical Notes: 9:16 aspect ratio, 1/80 shutter, controlled motion blur."
+    },
+    {
+      "id": 19,
+      "text": "Style & Mood: Photorealistic, coastal highway night. Subject (auto-match gender to input photo): Indonesian person, blue denim jacket, gray hoodie, leaning against guardrail. Vehicle (Sports Car): Silver Toyota 86 with blue striping, subtle widebody. Environment: Cliffside road, ocean spray, lighthouse beam in distance. Color & Lighting: Blue-teal palette, high contrast, rim light from lighthouse. Technical Notes: 9:16 aspect ratio, low angle, medium DOF."
+    },
+    {
+      "id": 20,
+      "text": "Style & Mood: Photorealistic, minimalist studio parking. Subject (auto-match gender to input photo): Indonesian person, satin navy dress under long coat, boots, confident stance. Vehicle (Sports Car): Matte gray Audi RS5, clean stance, ceramic brakes. Environment: Concrete walls, numbered bays, safety mirrors. Color & Lighting: Neutral cools, precise rim lighting, soft floor reflections. Technical Notes: 9:16 aspect ratio, 50mm prime, low noise."
+    },
+    {
+      "id": 21,
+      "text": "Style & Mood: Photorealistic, neon carwash. Subject (auto-match gender to input photo): Indonesian person, blue flannel over tee, rolled sleeves, hands clasped. Vehicle (Sports Car): Black Nissan 400Z with cyan underglow. Environment: Self-serve carwash bay, mist, colorful LED arches. Color & Lighting: Cyan-magenta mix, wet glossy surfaces, strong speculars. Technical Notes: 9:16 aspect ratio, 24mm lens, vibrant saturation."
+    },
+    {
+      "id": 22,
+      "text": "Style & Mood: Photorealistic, old warehouse district. Subject (auto-match gender to input photo): Indonesian person, navy bomber, pleated skirt, ankle boots, hair in bun. Vehicle (Sports Car): Midnight blue Lexus RC F, quad exhaust. Environment: Brick walls, rolling shutters, vintage signs. Color & Lighting: Navy-orange contrast, warm tungsten spill, cool ambient fill. Technical Notes: 9:16 aspect ratio, rule-of-thirds framing, mild grain."
+    },
+    {
+      "id": 23,
+      "text": "Style & Mood: Photorealistic, street festival night. Subject (auto-match gender to input photo): Indonesian person, graphic hoodie, crossbody bag, casual lean. Vehicle (Sports Car): Red Subaru WRX STI with hood scoop. Environment: Food stalls, paper lanterns, crowd blur. Color & Lighting: Red-gold festival glow, selective focus on subject. Technical Notes: 9:16 aspect ratio, 1/125 shutter, shallow DOF."
+    },
+    {
+      "id": 24,
+      "text": "Style & Mood: Photorealistic, temple gate approach. Subject (auto-match gender to input photo): Indonesian person, navy kimono-style jacket over streetwear, respectful pose. Vehicle (Sports Car): Gunmetal Nissan Fairlady Z S30 restomod. Environment: Stone path, torii gate silhouette, gentle fog. Color & Lighting: Blue-gray hues, soft lantern accents, calm atmosphere. Technical Notes: 9:16 aspect ratio, 35mm lens, soft contrast."
+    },
+    {
+      "id": 25,
+      "text": "Style & Mood: Photorealistic, shipping yard night. Subject (auto-match gender to input photo): Indonesian person, utility jacket, cargo pants, gloves in pocket. Vehicle (Sports Car): White Toyota Chaser JZX100, subtle livery. Environment: Stacked containers, sodium lamps, forklift blur. Color & Lighting: Yellow-blue split, industrial hardness, deep blacks. Technical Notes: 9:16 aspect ratio, low angle, moderate grain."
+    },
+    {
+      "id": 26,
+      "text": "Style & Mood: Photorealistic, stadium parking meetup. Subject (auto-match gender to input photo): Indonesian person, navy varsity jacket, high-waist jeans, sneakers. Vehicle (Sports Car): Blue Honda S2000 AP2, hardtop, roll bar. Environment: Stadium lights, painted numbers, snack stand in distance. Color & Lighting: Cool stadium white, soft shadows, reflective asphalt. Technical Notes: 9:16 aspect ratio, eye level, crisp sharpness."
+    },
+    {
+      "id": 27,
+      "text": "Style & Mood: Photorealistic, late-night gas station. Subject (auto-match gender to input photo): Indonesian person, blue rain shell, black joggers, hands warming near coffee cup. Vehicle (Sports Car): Black Toyota Mark II JZX90, idling vapors. Environment: Retro pump island, bright canopy, wet forecourt. Color & Lighting: Cyan-green cast, bright canopy highlights, puddle reflections. Technical Notes: 9:16 aspect ratio, 1/100 shutter, subtle bloom."
+    },
+    {
+      "id": 28,
+      "text": "Style & Mood: Photorealistic, monochrome city edge. Subject (auto-match gender to input photo): Indonesian person, long navy trench, umbrella closed at side. Vehicle (Sports Car): White Acura NSX, sleek lines emphasized. Environment: Concrete barriers, faint skyline, guard lights. Color & Lighting: Blue-white monochrome, high contrast edges, minimal color. Technical Notes: 9:16 aspect ratio, 50mm, clarity emphasis."
+    },
+    {
+      "id": 29,
+      "text": "Style & Mood: Photorealistic, cherry blossom street at night. Subject (auto-match gender to input photo): Indonesian person, navy cardigan over tee, gentle smile. Vehicle (Sports Car): Silver Mazda MX-5 ND with blue stripe. Environment: Petals on wet road, lanterns, small bridge. Color & Lighting: Soft pink-blue blend, reflective highlights, romantic mood. Technical Notes: 9:16 aspect ratio, low angle, shallow DOF."
+    },
+    {
+      "id": 30,
+      "text": "Style & Mood: Photorealistic, industrial refinery outskirts. Subject (auto-match gender to input photo): Indonesian person, navy coverall tied at waist, white tee, gloves tucked. Vehicle (Sports Car): Matte blue Toyota GR86, ducktail spoiler. Environment: Chain-link fence, warning lights, steam plumes. Color & Lighting: Cool cyan steel, orange beacons, harsh rim light. Technical Notes: 9:16 aspect ratio, 35mm, gritty texture."
+    },
+    {
+      "id": 31,
+      "text": "Style & Mood: Photorealistic, midnight car detail studio. Subject (auto-match gender to input photo): Indonesian person, navy apron, microfiber in hand. Vehicle (Sports Car): Black Nissan 300ZX Z32, mirror finish. Environment: Light tunnel, white LED bars, clean floor. Color & Lighting: Cool white precision, high specular reflections. Technical Notes: 9:16 aspect ratio, tripod-stable, ultra-sharp."
+    },
+    {
+      "id": 32,
+      "text": "Style & Mood: Photorealistic, rainy train crossing. Subject (auto-match gender to input photo): Indonesian person, blue waterproof parka, hood up, holding thermos. Vehicle (Sports Car): Red Mitsubishi FTO, headlights on. Environment: Crossing gates, warning lights, wet rails. Color & Lighting: Red-blue interplay, strong speculars, rain streaks. Technical Notes: 9:16 aspect ratio, 1/60 shutter, motion streaks."
+    },
+    {
+      "id": 33,
+      "text": "Style & Mood: Photorealistic, car wrap garage. Subject (auto-match gender to input photo): Indonesian person, navy tee, nitrile gloves, casual pose near roll of vinyl. Vehicle (Sports Car): White Subaru Impreza GC8 with blue wrap partially applied. Environment: Tool wall, squeegees, heat gun glow. Color & Lighting: Cool shop lights, blue accents, soft shadows. Technical Notes: 9:16 aspect ratio, 35mm, clean color accuracy."
+    },
+    {
+      "id": 34,
+      "text": "Style & Mood: Photorealistic, mountain pass lookout. Subject (auto-match gender to input photo): Indonesian person, navy fleece, beanie, hands in pockets. Vehicle (Sports Car): Gray Nissan Stagea wagon with Skyline front conversion. Environment: Guardrail, distant city lights, low clouds. Color & Lighting: Blue-gray atmosphere, subtle rim light, moody contrast. Technical Notes: 9:16 aspect ratio, low angle, medium DOF."
+    },
+    {
+      "id": 35,
+      "text": "Style & Mood: Photorealistic, minimalist rooftop helipad. Subject (auto-match gender to input photo): Indonesian person, navy techwear jacket, tapered pants, stance wide. Vehicle (Sports Car): White Toyota Celica GT-Four ST205. Environment: H-mark helipad, perimeter lights, skyline glow. Color & Lighting: Cool blue-white, crisp edges, faint haze. Technical Notes: 9:16 aspect ratio, top-down bias, controlled highlights."
+    },
+    {
+      "id": 36,
+      "text": "Style & Mood: Photorealistic, coastal mist boulevard. Subject (auto-match gender to input photo): Indonesian person, navy cardigan, scarf, relaxed lean on fender. Vehicle (Sports Car): Blue Nissan S13 Silvia with subtle kit. Environment: Palm-lined road, sea spray, distant pier. Color & Lighting: Cool cyan mist, soft highlights, gentle backlight. Technical Notes: 9:16 aspect ratio, 85mm portrait look, shallow DOF."
+    },
+    {
+      "id": 37,
+      "text": "Style & Mood: Photorealistic, autumn night market. Subject (auto-match gender to input photo): Indonesian person, blue varsity coat, camera sling, candid pose. Vehicle (Sports Car): Yellow Toyota MR2 SW20, pop-up lights up. Environment: Food stalls, hanging lights, steam from grills. Color & Lighting: Warm gold vs cool blue, reflective street, lively mood. Technical Notes: 9:16 aspect ratio, 1/125 shutter, soft grain."
+    },
+    {
+      "id": 38,
+      "text": "Style & Mood: Photorealistic, minimalist bridge arch. Subject (auto-match gender to input photo): Indonesian person, navy blazer over tee, tapered trousers, hands crossed. Vehicle (Sports Car): Silver Honda NSX NA1. Environment: Concrete arch shapes, symmetrical lines, river shimmer. Color & Lighting: Blue-silver palette, specular accents, deep shadows. Technical Notes: 9:16 aspect ratio, centered symmetry, high clarity."
+    },
+    {
+      "id": 39,
+      "text": "Style & Mood: Photorealistic, foggy suburban cul-de-sac. Subject (auto-match gender to input photo): Indonesian person, blue hoodie, joggers, one foot on curb. Vehicle (Sports Car): Black Toyota Soarer JZZ30 on polished wheels. Environment: Quiet houses, fog, streetlight halos. Color & Lighting: Cool blue haze, soft contrast, glowing highlights. Technical Notes: 9:16 aspect ratio, 35mm, low noise."
+    },
+    {
+      "id": 40,
+      "text": "Style & Mood: Photorealistic, art museum forecourt. Subject (auto-match gender to input photo): Indonesian person, navy long coat, tote bag, poised posture. Vehicle (Sports Car): White Porsche Cayman GT4, subtle decals. Environment: Modern stone plaza, reflecting pool edge. Color & Lighting: Cool daylight-blue at night, crisp edges, soft fill. Technical Notes: 9:16 aspect ratio, 50mm, clean color grading."
+    },
+    {
+      "id": 41,
+      "text": "Style & Mood: Photorealistic, roadside diner neon. Subject (auto-match gender to input photo): Indonesian person, navy flannel overshirt, beanie, relaxed lean. Vehicle (Sports Car): Red Nissan 180SX kouki, light smoke from exhaust. Environment: Classic diner sign, checker floor glimpses, chrome trim. Color & Lighting: Red-blue neon, bright sign reflections, moody blacks. Technical Notes: 9:16 aspect ratio, low angle, shallow DOF."
+    },
+    {
+      "id": 42,
+      "text": "Style & Mood: Photorealistic, airport drop-off lane at night. Subject (auto-match gender to input photo): Indonesian person, navy trench, rolling suitcase, glance to camera. Vehicle (Sports Car): Gray BMW M2 Competition, LED DRLs. Environment: Terminal canopy, directional arrows, glass facade. Color & Lighting: Cool white-blue, reflective floors, clean highlights. Technical Notes: 9:16 aspect ratio, panning-friendly 1/80, slight motion trails on background."
+    },
+    {
+      "id": 43,
+      "text": "Style & Mood: Photorealistic, amusement park lot. Subject (auto-match gender to input photo): Indonesian person, navy bomber, graphic tee, playful expression. Vehicle (Sports Car): Lime green Lamborghini Huracan for contrast. Environment: Ferris wheel lights, ticket booth glow, asphalt shine. Color & Lighting: Lime-cyan-pop, high contrast, glossy reflections. Technical Notes: 9:16 aspect ratio, 24mm, punchy saturation."
+    },
+    {
+      "id": 44,
+      "text": "Style & Mood: Photorealistic, quiet library annex street. Subject (auto-match gender to input photo): Indonesian person, navy cardigan, glasses, book in hand. Vehicle (Sports Car): Dark blue Mercedes-AMG A45 hatch with aero kit. Environment: Brick facade, soft lamps, fallen leaves. Color & Lighting: Blue-amber balance, subdued highlights, cozy mood. Technical Notes: 9:16 aspect ratio, eye level, gentle grain."
+    },
+    {
+      "id": 45,
+      "text": "Style & Mood: Photorealistic, snowy overpass (light snow). Subject (auto-match gender to input photo): Indonesian person, navy parka with fur trim, gloves, breath visible. Vehicle (Sports Car): White Nissan Skyline R32 on winter setup. Environment: Snow-dusted guardrails, diffused city lights. Color & Lighting: White-blue coolness, soft diffusion, low contrast. Technical Notes: 9:16 aspect ratio, 1/125 shutter, clean whites."
+    },
+    {
+      "id": 46,
+      "text": "Style & Mood: Photorealistic, sunrise-bleed into night look (stylized). Subject (auto-match gender to input photo): Indonesian person, navy satin bomber, reflective sunglasses. Vehicle (Sports Car): Silver McLaren 720S, doors closed. Environment: Empty boulevard, long perspective lines, faint haze. Color & Lighting: Blue-orange split, glossy highlights, long shadows. Technical Notes: 9:16 aspect ratio, 35mm, cinematic grade."
+    },
+    {
+      "id": 47,
+      "text": "Style & Mood: Photorealistic, graffiti alley showcase. Subject (auto-match gender to input photo): Indonesian person, navy hoodie under denim jacket, hands clasped. Vehicle (Sports Car): Yellow Ferrari 488 GTB, subtle reflections of murals. Environment: Colorful murals, string lights, textured pavement. Color & Lighting: Yellow-cyan contrast, rim light, controlled glare. Technical Notes: 9:16 aspect ratio, low angle, crisp textures."
+    },
+    {
+      "id": 48,
+      "text": "Style & Mood: Photorealistic, modern cafe curbside. Subject (auto-match gender to input photo): Indonesian person, navy blazer, white tee, tapered jeans, coffee to-go. Vehicle (Sports Car): White Tesla Model 3 Performance on sport wheels. Environment: Minimalist cafe facade, warm interior glow. Color & Lighting: Warm interior against cool exterior, balanced exposure. Technical Notes: 9:16 aspect ratio, 50mm, natural color."
+    },
+    {
+      "id": 49,
+      "text": "Style & Mood: Photorealistic, scrapyard edge. Subject (auto-match gender to input photo): Indonesian person, navy work jacket, boots, rugged stance. Vehicle (Sports Car): Blue Mazda RX-8 with mild kit. Environment: Stacked wrecks, sodium lamps, sparks in the distance (visual only). Color & Lighting: Blue-amber grit, high contrast, textured shadows. Technical Notes: 9:16 aspect ratio, 28mm, gritty sharpening."
+    },
+    {
+      "id": 50,
+      "text": "Style & Mood: Photorealistic, riverfront promenade at night. Subject (auto-match gender to input photo): Indonesian person, navy long coat, scarf, hands in pockets, calm gaze. Vehicle (Sports Car): Silver Toyota Supra A90 with blue accent stripe. Environment: Boardwalk rails, city reflections on water, distant bridge lights. Color & Lighting: Blue-silver palette, glossy reflections, clean rim light. Technical Notes: 9:16 aspect ratio, low angle, shallow DOF."
+    }
+  ]
+}
